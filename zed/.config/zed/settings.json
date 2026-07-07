@@ -298,6 +298,19 @@
       },
       "tab_size": 2,
     },
+    "JSONL": {
+      "code_actions_on_format": {
+        "source.fixAll.oxlint": true,
+      },
+      "format_on_save": "on",
+      "formatter": "language_server",
+      "language_servers": ["oxlint"],
+      "preferred_line_length": 80,
+      "prettier": {
+        "allowed": false,
+      },
+      "tab_size": 2,
+    },
     "JavaScript": {
       "code_actions_on_format": {
         "source.fixAll.oxlint": true,
