@@ -35,6 +35,8 @@ lilith.packages
 omega.packages
 ```
 
+Home Manager in [nixos-config](https://github.com/rbright/nixos-config) owns `~/.aws/config` on omega and lilith, so no host stows an `aws` package. AWS CLI credentials and caches stay unmanaged in `~/.aws`.
+
 ## 🌍 Cross-OS Path Strategy
 
 When config paths differ by OS (for example `~/Library/...` on macOS vs `~/.config/...` on Linux), use this approach:

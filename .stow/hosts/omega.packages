@@ -1,7 +1,5 @@
 # Host: omega (Desktop Workstation / NixOS)
 
-aws
-boto
 neovim
 vnc
 zed
